@@ -1,0 +1,8 @@
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\webapp1.exe
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\appsettings.Development.json
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\appsettings.json
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\dotnet-tools.json
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\webapp1.dll
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\webapp1.deps.json
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\webapp1.runtimeconfig.json
+C:\Users\pawan\source\repos\webapp1\webapp1\obj\Docker\publish\webapp1.pdb
